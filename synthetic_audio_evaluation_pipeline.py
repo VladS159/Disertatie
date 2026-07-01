@@ -77,7 +77,32 @@ TEST_TEXTS = [
     "Șoferul grăbit a claxonat lung, depășind o căruță greoaie încărcată cu fân uscat.",
     "Ciobanul își fluieră câinii, adunând turma de oi de pe pajiștea înverzită.",
     "Amintirea acelei dimineți cețoase a rămas întipărită adânc în sufletul călătorului străin.",
-    "Băiatul pistruiat a aruncat o pietricică rotundă, tulburând oglinda liniștită a lacului."
+    "Băiatul pistruiat a aruncat o pietricică rotundă, tulburând oglinda liniștită a lacului.",
+    "Peștele argintiu a sărit curajos din apa tulbure a pârâului rece.",
+    "Bunicul își caută ochelarii rătăciți pe polița prăfuită din bucătărie.",
+    "Căprioara speriată s-a ascuns iute în desișul întunecat al codrului.",
+    "Fata moșului torcea lână aspră lângă soba încinsă din odaie.",
+    "Gândacul verde s-a cățărat încet pe frunza lată de brusture.",
+    "Ușa scârțâitoare a vechiului hambar s-a trântit brusc în bătaia vântului.",
+    "Zidăria turnului dărăpănat a fost năpădită de iederă sălbatică și mușchi.",
+    "Cizmarul cel harnic a bătut un cui îndoit în talpa ghetei roase.",
+    "O ghindă coaptă a căzut bufniind pe acoperișul de șindrilă al cabanei.",
+    "Măicuța a frământat aluatul pufos pentru cozonacii cu nucă și stafide.",
+    "Șarpele șiret s-a strecurat furiș sub piatra încălzită de razele soarelui.",
+    "Păunul mândru și-a rotat coada strălucitoare în curtea boierească.",
+    "Cireșele pietroase din livada bunicilor au un gust dulce-acrișor inconfundabil.",
+    "Călărețul ostenit a tras frâiele calului neastâmpărat la marginea prăpastiei.",
+    "Ciocănitoarea a tocat mărunt scoarța groasă a stejarului uscat.",
+    "Țânțarul sâcâitor i-a tulburat somnul liniștit al copilei obosite.",
+    "Geamantanul greu a alunecat zgomotos pe treptele înguste de lemn.",
+    "Fierarul satului a bătut potcoava roșie pe nicovala uriașă și neagră.",
+    "O bufniță înțeleaptă a clipit somnoroasă din scorbura ferită de ploaie.",
+    "Bătrâna a cules câteva crenguțe de mușețel pentru un ceai tămăduitor.",
+    "Jderul agil a înșfăcat prada și s-a făcut nevăzut în hățișul pădurii.",
+    "Măturătorul a strâns frunzele ruginii într-o grămadă mare la colțul străzii.",
+    "Vâslașul a tăiat apa învolburată cu mișcări precise și pline de forță.",
+    "Puiul de gâscă a ciugulit o fărâmă de pâine de pe poteca bătătorită.",
+    "Muntele acoperit de nea strălucea feeric sub cerul senin de iarnă."
 ]
 
 def clean_text(t):
